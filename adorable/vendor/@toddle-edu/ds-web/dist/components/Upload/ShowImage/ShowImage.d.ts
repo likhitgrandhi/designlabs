@@ -1,0 +1,32 @@
+import { CSSProperties } from "react";
+import { OptionInterface } from "../../../deprecated/Dropdown";
+import { AspectRatioType, ModeType, UploadType } from "../../../Utils/commonTypes";
+export interface ShowImageProps {
+    ratio: AspectRatioType | string;
+    onUploadFromDevice: () => void;
+    croppedImage?: string;
+    setSourceImage?: (image: string) => void;
+    setCroppedImage?: (image: string) => void;
+    progress?: number;
+    onDeleteClick?: () => void;
+    dropdownOptions?: OptionInterface[];
+    onOptionClick?: (option: string) => void;
+    isPixabayEnabled?: boolean;
+    onAddFromPixabay?: () => void;
+    testId?: string;
+    disabled?: boolean;
+    isCropModalOpen?: boolean;
+    minHeight?: CSSProperties["minHeight"];
+    mode?: ModeType;
+    type?: UploadType;
+    setCropModal?: (value: boolean) => void;
+    allowCrop?: boolean;
+    onPlayClick?: () => void;
+    showActionsOnHover?: boolean;
+    t: (key: string) => string;
+    altText?: string;
+    editButtonType?: "outlined" | "fill";
+    variant?: "outlined" | "plain";
+    borderType?: "dashed" | "solid";
+}
+export declare const ShowImage: ({ ratio, onUploadFromDevice, croppedImage, setSourceImage, setCroppedImage, progress, onDeleteClick, dropdownOptions, onOptionClick, isPixabayEnabled, onAddFromPixabay, testId, disabled, minHeight, mode, type, setCropModal, allowCrop, onPlayClick, showActionsOnHover, editButtonType, variant, borderType, altText, t, }: ShowImageProps) => JSX.Element;

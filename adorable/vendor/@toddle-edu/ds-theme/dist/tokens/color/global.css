@@ -1,0 +1,118 @@
+/* ! NOTE:  */
+/* When updating this file please update the `globalColors` variable */
+/* in commonHelpers.ts file inside ds-web package to maintain consistency */
+@layer base {
+  :root {
+    --blue-100: #003f49;
+    --blue-200: #004e5a;
+    --blue-300: #00616e;
+    --blue-400: #008392;
+    --blue-500: #00b0c2;
+    --blue-600: #00c9e0;
+    --blue-700: #30e3f7;
+    --blue-800: #7feaf6;
+    --blue-900: #bffbfb;
+    --blue-950: #e5fbfd;
+
+    --green-100: #284000;
+    --green-200: #324f00;
+    --green-300: #3e6100;
+    --green-400: #5d8200;
+    --green-500: #6d9c00;
+    --green-600: #8bc011;
+    --green-700: #a2d03a;
+    --green-800: #c8e487;
+    --green-900: #e3f1c3;
+    --green-950: #f4f9e7;
+
+    --neutral-100: #1f1f1f;
+    --neutral-200: #333333;
+    --neutral-300: #525252;
+    --neutral-400: #707070;
+    --neutral-500: #8f8f8f;
+    --neutral-600: #adadad;
+    --neutral-700: #cccccc;
+    --neutral-800: #e6e6e6;
+    --neutral-900: #f5f5f5;
+    --neutral-950: #fafafa;
+    --neutral-black: #000000;
+    --neutral-white: #ffffff;
+
+    --orange-100: #592716;
+    --orange-200: #752e20;
+    --orange-300: #9f3c19;
+    --orange-400: #ca4f25;
+    --orange-500: #e8653a;
+    --orange-600: #ff865d;
+    --orange-700: #ffa486;
+    --orange-800: #ffc2ae;
+    --orange-900: #ffe0d6;
+    --orange-950: #fff2ee;
+
+    --pink-100: #6e043c;
+    --pink-200: #980754;
+    --pink-300: #a61c58;
+    --pink-400: #cd3769;
+    --pink-500: #ef4371;
+    --pink-600: #ff5c88;
+    --pink-700: #ff8dac;
+    --pink-800: #ffb5c9;
+    --pink-900: #ffdae4;
+    --pink-950: #fff0f6;
+
+    --purple-100: #5a187a;
+    --purple-200: #6b228f;
+    --purple-300: #832dad;
+    --purple-400: #a43dd7;
+    --purple-500: #b646ee;
+    --purple-600: #cc66ff;
+    --purple-700: #da8fff;
+    --purple-800: #e7b9fe;
+    --purple-900: #f3dcff;
+    --purple-950: #faf1fe;
+
+    --red-100: #780c11;
+    --red-200: #970f15;
+    --red-300: #ad1d22;
+    --red-400: #d63a3f;
+    --red-500: #f04c54;
+    --red-600: #ff6169;
+    --red-700: #ff8d92;
+    --red-800: #ffb2b6;
+    --red-900: #ffd9da;
+    --red-950: #ffefef;
+
+    --teal-100: #00412f;
+    --teal-200: #006145;
+    --teal-300: #00785c;
+    --teal-400: #008768;
+    --teal-500: #03b390;
+    --teal-600: #04d4aa;
+    --teal-700: #5adec3;
+    --teal-800: #93ead8;
+    --teal-900: #c0f3e9;
+    --teal-950: #e6faf6;
+
+    --violet-100: #2b2b8e;
+    --violet-200: #3838ab;
+    --violet-300: #4242c3;
+    --violet-400: #5a5ae2;
+    --violet-500: #6a6af5;
+    --violet-600: #8585ff;
+    --violet-700: #a4a4fe;
+    --violet-800: #c3c3ff;
+    --violet-900: #e3e3ff;
+    --violet-950: #f3f3ff;
+
+    --yellow-100: #5c2b00;
+    --yellow-200: #723500;
+    --yellow-300: #954b00;
+    --yellow-400: #b56000;
+    --yellow-500: #d67d00;
+    --yellow-600: #ffaa00;
+    --yellow-700: #ffc95c;
+    --yellow-800: #ffd97f;
+    --yellow-900: #ffeebf;
+    --yellow-950: #fff8e5;
+  }
+}

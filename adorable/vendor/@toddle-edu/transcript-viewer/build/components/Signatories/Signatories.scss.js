@@ -1,0 +1,1 @@
+var i={container:"Signatories_container__MixR8",row:"Signatories_row__1RZ8-",signatory:"Signatories_signatory__FZSGP",imageWrapper:"Signatories_imageWrapper__CaFTO",image:"Signatories_image__SI8jU",imagePlaceholder:"Signatories_imagePlaceholder__Pd2Vs",name:"Signatories_name__qdD9f",designation:"Signatories_designation__kkQnn"};export{i as default};

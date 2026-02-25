@@ -1,0 +1,1 @@
+var e={titleValue:"CenterLayout_titleValue__g2CdX",dateContainer:"CenterLayout_dateContainer__RGxvI",issueDate:"CenterLayout_issueDate__pfQTS",issueDateValue:"CenterLayout_issueDateValue__RnyBQ"};export{e as default};

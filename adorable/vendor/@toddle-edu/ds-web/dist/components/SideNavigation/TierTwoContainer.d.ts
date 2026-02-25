@@ -1,0 +1,3 @@
+/// <reference types="react" />
+import { OptionComponentProps, SideNavigationV2Props } from "./SideNavigation";
+export declare const TierTwoOption: ({ option: { key, title, subtext, isDivider, prefix, suffix, listType, isDisabled, children, hasCheckbox, isExpanded, isSliderSubmenu, iconSize, role, }, selectedOptionKey, onClick, isParentDisabled, options, rootKey, showSuffixOnHover, testId, onCheckboxClick, checkboxesState, parentHasCheckbox, showCheckboxesForAll, isCascadingOption, isCollapsible, onAccordionClick, hasStickyHeaders, focusedOptionRef, cascadingOptionsContainerRef, setFocusedOptionIndex, }: OptionComponentProps & SideNavigationV2Props) => JSX.Element;

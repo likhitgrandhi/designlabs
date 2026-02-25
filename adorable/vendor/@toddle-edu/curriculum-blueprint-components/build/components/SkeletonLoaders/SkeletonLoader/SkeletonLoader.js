@@ -1,0 +1,1 @@
+import t from"../../../_virtual/index.js";import s from"./SkeletonLoader.scss.js";import{jsx as e}from"react/jsx-runtime";const r=r=>{const{width:o,height:i,customClasses:a}=r,m=t({[s.container]:!0},a);return e("div",{style:{width:o,height:i},className:m})};export{r as default};

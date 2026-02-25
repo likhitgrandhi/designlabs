@@ -1,0 +1,1 @@
+var e={sidebarContainer:"Sidebar_sidebarContainer__zbcHD",sidebarItem:"Sidebar_sidebarItem__Nr-cr",rootItem:"Sidebar_rootItem__I9uOf",nestedItem:"Sidebar_nestedItem__PtQ0G",selectedItem:"Sidebar_selectedItem__Ev-5n",unselectedItem:"Sidebar_unselectedItem__PQiYn",icon:"Sidebar_icon__1zRB5"};export{e as default};

@@ -1,0 +1,42 @@
+import React from "react";
+import moment from "moment";
+import { WithDsVersionProp } from "../../Utils/commonTypes";
+import { DatePickerPropsV3 } from "../../components/DatePicker";
+export declare type DatePickerType = "date" | "month" | "year" | "week";
+export declare type DatePickerVariantType = "inline" | "outlined";
+export declare type DatePickerSizeType = "medium" | "large";
+export interface DatePickerProps {
+    picker?: DatePickerType;
+    format?: string;
+    value?: moment.Moment | null;
+    label?: string;
+    variant?: DatePickerVariantType;
+    size?: DatePickerSizeType;
+    isClearable?: boolean;
+    disabled?: boolean;
+    disabledDays?: Array<number>;
+    minDate?: moment.Moment | null;
+    maxDate?: moment.Moment | null;
+    startDate?: moment.Moment | null;
+    hasError?: boolean;
+    onChange?: (value1: moment.Moment | null, value2?: moment.Moment | null, action?: {
+        changeType: DatePickerType | "time";
+    }) => void;
+    children?: React.ReactElement;
+    inputReadOnly?: boolean;
+    showDay?: boolean;
+    showTimePicker?: boolean;
+    testId?: string;
+    initialTime?: moment.Moment;
+    timePickerLabel?: string;
+    minTime?: moment.Moment;
+    maxTime?: moment.Moment;
+    customDefaultString?: string;
+    allowYearSelection?: boolean;
+    "aria-label"?: string;
+    "aria-labelledby"?: string;
+    "aria-describedby"?: string;
+    "aria-required"?: boolean;
+}
+declare const DatePickerSelector: React.ForwardRefExoticComponent<((DatePickerPropsV3 | DatePickerProps) & WithDsVersionProp) & React.RefAttributes<unknown>>;
+export { DatePickerSelector as DatePicker };

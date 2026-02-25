@@ -1,0 +1,1 @@
+import e from"../SkeletonLoader/SkeletonLoader.js";import t from"./OverviewLoader.scss.js";import{jsxs as i,jsx as r}from"react/jsx-runtime";const o=()=>i("div",{className:t.container,children:[r(e,{width:"100%",height:"240px"}),r(e,{width:"332px",height:"32px"}),r(e,{width:"100%",height:"64px"}),r(e,{width:"100%",height:"212px"})]});export{o as default};

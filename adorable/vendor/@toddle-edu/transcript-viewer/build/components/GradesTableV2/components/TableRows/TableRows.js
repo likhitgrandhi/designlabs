@@ -1,0 +1,1 @@
+import t from"lodash";import{jsx as r}from"react/jsx-runtime";const a=({rowData:a,isHeader:e})=>t.map(a,({id:a,value:o,style:l})=>{const n=e?"th":"td";return r("tr",{style:l,children:t.map(o,({id:t,value:a,style:e,colSpan:o,rowSpan:l})=>r(n,{style:e,colSpan:o,rowSpan:l,children:a},t))},a)});export{a as default};

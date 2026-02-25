@@ -1,0 +1,1 @@
+var t={container:"EntityCard_container__OJ9yi",imageContainer:"EntityCard_imageContainer__s7-3o",image:"EntityCard_image__ndsTQ",contentContainer:"EntityCard_contentContainer__G0e8C",title:"EntityCard_title__8RL65",subtitle:"EntityCard_subtitle__ZhomW"};export{t as default};

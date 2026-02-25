@@ -1,0 +1,12 @@
+import * as React from "react";
+import withSystemIcon from "../utils/withSystemIcon";
+import * as BoldIconsModule from "../outlined-bold-icons";
+import * as ExtraBoldIconsModule from "../outlined-extra-bold-icons";
+const SvgDashedCircleTickOutlined = React.forwardRef((props, svgRef) => {
+    return (React.createElement("svg", Object.assign({ viewBox: "0 0 32 32", ref: svgRef }, props),
+        React.createElement("path", { d: "M17.048 27.955a1 1 0 11.172 1.992 14.187 14.187 0 01-2.44 0 1 1 0 01.172-1.992 12.179 12.179 0 002.096 0zm-9.323-1.88a1 1 0 011.392-.244c.57.4 1.175.751 1.81 1.048a1 1 0 11-.846 1.811A13.991 13.991 0 017.97 27.47a1 1 0 01-.244-1.394zm15.158-.244a1 1 0 011.148 1.638c-.664.465-1.37.875-2.112 1.221a1 1 0 11-.847-1.811 11.99 11.99 0 001.81-1.048zM3.792 20.59a1 1 0 011.33.482 11.99 11.99 0 001.047 1.81 1 1 0 01-1.638 1.15 13.981 13.981 0 01-1.221-2.113 1 1 0 01.482-1.33zm23.087.482a1 1 0 111.811.847 13.987 13.987 0 01-1.221 2.112 1 1 0 01-1.638-1.148c.4-.57.751-1.175 1.048-1.81zM2 16c0-.41.018-.818.053-1.22a1 1 0 111.992.172 12.17 12.17 0 000 2.096 1 1 0 11-1.992.172A14.17 14.17 0 012 16zm26 0c0-.353-.015-.703-.045-1.048a1 1 0 111.992-.172 14.187 14.187 0 010 2.44 1 1 0 01-1.992-.172c.03-.345.045-.695.045-1.048zM4.531 7.969A1 1 0 016.17 9.117c-.4.57-.751 1.175-1.048 1.81a1 1 0 11-1.811-.846c.346-.742.756-1.448 1.221-2.112zm21.544-.244a1 1 0 011.394.244c.465.664.875 1.37 1.221 2.112a1 1 0 11-1.811.847 11.991 11.991 0 00-1.048-1.81 1 1 0 01.244-1.393zM10.081 3.31a1 1 0 01.847 1.811 11.99 11.99 0 00-1.81 1.048 1 1 0 01-1.15-1.638c.665-.465 1.371-.875 2.113-1.221zm10.509.482a1 1 0 011.329-.482c.742.346 1.448.756 2.112 1.221a1 1 0 01-1.148 1.638c-.57-.4-1.175-.751-1.81-1.048a1 1 0 01-.483-1.329zM16 2c.41 0 .817.018 1.22.053a1 1 0 11-.172 1.992 12.17 12.17 0 00-2.096 0 1 1 0 11-.172-1.992A14.17 14.17 0 0116 2zM20.293 12.293a1 1 0 111.414 1.414l-7 7a1 1 0 01-1.414 0l-3-3a1 1 0 111.414-1.414L14 18.586l6.293-6.293z" })));
+});
+const MemoForwardRef = React.memo(SvgDashedCircleTickOutlined);
+MemoForwardRef.displayName = "DashedCircleTick";
+export default withSystemIcon(MemoForwardRef, "SvgDashedCircleTickOutlined", BoldIconsModule, ExtraBoldIconsModule);
+//# sourceMappingURL=DashedCircleTickOutlined.js.map

@@ -1,0 +1,23 @@
+export const defaultColorPaletteV2 = [
+    { color: "var(--blue-800)", "aria-label": "Light Blue" },
+    { color: "var(--pink-800)", "aria-label": "Light Pink" },
+    { color: "var(--violet-800)", "aria-label": "Light Violet" },
+    { color: "var(--teal-800)", "aria-label": "Light Teal" },
+    { color: "var(--yellow-800)", "aria-label": "Light Yellow" },
+    { color: "var(--blue-600)", "aria-label": "Bright Blue" },
+    { color: "var(--pink-600)", "aria-label": "Bright Pink" },
+    { color: "var(--violet-600)", "aria-label": "Bright Violet" },
+    { color: "var(--teal-600)", "aria-label": "Bright Teal" },
+    { color: "var(--yellow-600)", "aria-label": "Bright Yellow" },
+    { color: "var(--neutral-800)", "aria-label": "Light Gray" },
+    { color: "var(--orange-800)", "aria-label": "Light Orange" },
+    { color: "var(--purple-800)", "aria-label": "Light Purple" },
+    { color: "var(--green-800)", "aria-label": "Light Green" },
+    { color: "var(--yellow-400)", "aria-label": "Dark Yellow" },
+    { color: "var(--neutral-600)", "aria-label": "Medium Gray" },
+    { color: "var(--orange-600)", "aria-label": "Bright Orange" },
+    { color: "var(--purple-600)", "aria-label": "Bright Purple" },
+    { color: "var(--green-600)", "aria-label": "Bright Green" },
+    { color: "var(--pink-200)", "aria-label": "Dark Pink" },
+];
+//# sourceMappingURL=constants.js.map

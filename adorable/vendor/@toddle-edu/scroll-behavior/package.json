@@ -1,0 +1,46 @@
+{
+  "name": "@toddle-edu/scroll-behavior",
+  "version": "0.11.6",
+  "description": "Pluggable browser scroll management",
+  "files": [
+    "lib",
+    "es"
+  ],
+  "main": "lib/index.js",
+  "module": "es/index.js",
+  "types": "lib/index.d.ts",
+  "scripts": {
+    "build": "npm run build:cjs && npm run build:esm && npm run build:types",
+    "build:cjs": "babel -d lib --delete-dir-on-start src",
+    "build:esm": "babel --env-name esm -d es --delete-dir-on-start src",
+    "build:types": "cpy types/*.d.ts lib",
+    "format": "eslint --fix . && npm run prettier -- --write",
+    "lint": "eslint . && npm run prettier -- -l",
+    "prepublish": "npm run build",
+    "prettier": "prettier --ignore-path .eslintignore '**/*.{md,ts,tsx}'"
+  },
+  "lint-staged": {
+    "*.js": "eslint --fix",
+    "*.{md,ts,tsx}": "prettier --write"
+  },
+  "keywords": [
+    "scroll"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dom-helpers": "^5.1.4",
+    "invariant": "^2.2.4",
+    "page-lifecycle": "^0.1.2"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.12.13",
+    "@babel/core": "^7.12.13",
+    "@babel/polyfill": "^7.12.1",
+    "babel-loader": "^8.2.2",
+    "babel-plugin-add-module-exports": "^1.0.4",
+    "babel-plugin-istanbul": "^6.0.0",
+    "babel-polyfill": "^6.26.0",
+    "cpy-cli": "^5.0.0"
+  },
+  "gitHead": "56b8892f5ac984ee2943f8426976c7ec686e7366"
+}

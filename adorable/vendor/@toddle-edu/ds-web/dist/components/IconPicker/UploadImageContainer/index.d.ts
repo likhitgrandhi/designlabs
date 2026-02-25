@@ -1,0 +1,1 @@
+export { UploadImageContainer } from "./UploadImageContainer";

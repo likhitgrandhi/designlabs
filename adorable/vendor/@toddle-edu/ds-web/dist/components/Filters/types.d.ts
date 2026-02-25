@@ -1,0 +1,50 @@
+import { ComponentType, FunctionComponent, ReactElement, MouseEvent, KeyboardEvent } from "react";
+import type { Key } from "react-stately";
+import type { MenuOptionProps, SelectedKeysType } from "../Menu/commonHelpers/commonTypes";
+import { ButtonPropsV2 } from "../Button";
+export declare type ChildrenType = ReactElement<FunctionComponent | ButtonPropsV2, ComponentType<FunctionComponent | ButtonPropsV2>>;
+export declare type SearchValueKeysType = Record<Key, string>;
+declare type FilterMenuVariant = "inline" | "cascading";
+export interface FilterMenuOptionProps extends MenuOptionProps {
+    selectionType?: "radio" | "checkbox";
+    allOptionsPrefix?: ReactElement;
+    allOptionsLabel?: string;
+    isSearchedItem?: boolean;
+    options?: FilterMenuOptionProps[];
+}
+export interface FilterMenuProps {
+    children: ChildrenType;
+    variant?: FilterMenuVariant;
+    options: FilterMenuOptionProps[];
+    selectedItemKeys?: SelectedKeysType;
+    searchText?: SearchValueKeysType;
+    pinnedKeys?: Key[];
+    disabled?: boolean;
+    isMatchingTextEnabled?: boolean;
+    isSearchEnabled?: boolean;
+    isPinEnabled?: boolean;
+    isResetAllEnabled?: boolean;
+    isSelectAllEnabled?: boolean;
+    hasMultilineOptions?: boolean;
+    isConfirmation?: boolean;
+    showSelectedOptionsOnTop?: boolean;
+    sortSelectedOptions?: boolean;
+    showSelectAllDivider?: boolean;
+    showSectionHeaderCheckbox?: boolean;
+    placement?: string;
+    noResultDescription?: string;
+    noResultLabel?: string;
+    resetButtonText?: string;
+    testId?: string;
+    infiniteScrollLoader?: ReactElement;
+    onChange?: (selectedKeys?: SelectedKeysType | Key[]) => void;
+    disabledSearch?: Key[];
+    onOpenChange?: (isOpen: boolean) => void;
+    onPinKeysChange?: (pinnedKeys: Key[]) => void;
+    onSearchTextChange?: (key?: Key, text?: string) => void;
+    onSubMenuChange?: (key: Key) => void;
+    onResetSelection?: (e: MouseEvent<HTMLButtonElement> | KeyboardEvent<HTMLButtonElement>) => void;
+    onScrollEnd?: (key?: Key) => void;
+    getPopupContainer?: () => HTMLElement;
+}
+export {};

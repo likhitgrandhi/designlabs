@@ -1,0 +1,26 @@
+@layer base {
+  :root {
+    --lh-00: 0px;
+    --lh-12: 12px;
+    --lh-16: 16px;
+    --lh-20: 20px;
+    --lh-24: 24px;
+    --lh-28: 28px;
+    --lh-32: 32px;
+    --lh-40: 40px;
+    --lh-48: 48px;
+    --lh-56: 56px;
+
+    --line-height-00: var(--lh-00);
+    --line-height-50: var(--lh-12);
+    --line-height-75: var(--lh-16);
+    /* 100 is base line height */
+    --line-height-100: var(--lh-20);
+    --line-height-200: var(--lh-24);
+    --line-height-300: var(--lh-28);
+    --line-height-400: var(--lh-32);
+    --line-height-500: var(--lh-40);
+    --line-height-600: var(--lh-48);
+    --line-height-700: var(--lh-56);
+  }
+}

@@ -1,0 +1,1 @@
+var e={container:"StudentFields_container__zhnCw",field:"StudentFields_field__c5AZv",fieldLabel:"StudentFields_fieldLabel__IV613",placeholderWrapper:"StudentFields_placeholderWrapper__bI4bJ",placeholder:"StudentFields_placeholder__izsKJ",fieldValue:"StudentFields_fieldValue__oBsfp"};export{e as default};

@@ -1,0 +1,49 @@
+{
+  "private": false,
+  "files": [
+    "dist"
+  ],
+  "name": "@toddle-edu/ds-icons",
+  "version": "1.20.1",
+  "main": "dist/index.js",
+  "sideEffects": false,
+  "license": "MIT",
+  "scripts": {
+    "start": "yarn clean && tsc && yarn copy:assets && tsc --watch",
+    "start:storybook": "cd ../../storybook && yarn storybook",
+    "build:package": "yarn clean &&  tsc && yarn copy:assets",
+    "copy:assets": "copyfiles -f \"./src/assets/*\" ./dist/assets/",
+    "generate-icons:filled": "rm -rf ./src/filled-icons && svgr --svgo-config ./configs/filled-icons-svgoconfig.json --template ./templates/filled-icons-template.js -d ./src/filled-icons ./src/raw-icons/filled-icons && npx prettier --write src/filled-icons/index.tsx",
+    "generate-icons:equation": "rm -rf ./src/equation-icons && svgr --svgo-config ./configs/equation-icons-svgoconfig.json --template ./templates/equation-icons-template.js -d ./src/equation-icons --config-file .svgrrc-js.yml ./src/raw-icons/equation-icons && npx prettier --write src/equation-icons/index.js",
+    "generate-icons:doc-editor": "rm -rf ./src/doc-editor && svgr --svgo-config ./configs/doc-editor-icons-svgoconfig.json --template ./templates/doc-editor-icons-template.js -d ./src/doc-editor-icons --config-file .svgrrc-js.yml ./src/raw-icons/doc-editor-icons && npx prettier --write src/doc-editor-icons/index.js",
+    "generate-icons:outlined": "rm -rf ./src/outlined-icons && svgr --svgo-config ./configs/outlined-icons-svgoconfig.json --template ./templates/outlined-icons-template.js -d ./src/outlined-icons ./src/raw-icons/outlined-icons && npx prettier --write src/outlined-icons/index.tsx",
+    "generate-bold-icons:outlined": "rm -rf ./src/outlined-bold-icons && svgr --svgo-config ./configs/outlined-icons-svgoconfig.json --template ./templates/outlined-bold-extrabold-icons-template.js -d ./src/outlined-bold-icons ./src/raw-icons/outlined-bold-icons && npx prettier --write src/outlined-bold-icons/index.tsx",
+    "generate-extra-bold-icons:outlined": "rm -rf ./src/outlined-extra-bold-icons && svgr --svgo-config ./configs/outlined-icons-svgoconfig.json --template ./templates/outlined-bold-extrabold-icons-template.js -d ./src/outlined-extra-bold-icons ./src/raw-icons/outlined-extra-bold-icons && npx prettier --write src/outlined-extra-bold-icons/index.tsx",
+    "generate-icons:colored": "rm -rf ./src/colored-icons && svgr --svgo-config ./configs/colored-icons-svgoconfig.json --template ./templates/colored-icons-template.js -d ./src/colored-icons ./src/raw-icons/colored-icons && npx prettier --write src/colored-icons/index.tsx",
+    "generate-icons:brand": "rm -rf ./src/brand-icons && svgr --svgo-config ./configs/brand-icons-svgoconfig.json --template ./templates/brand-icons-template.js -d ./src/brand-icons ./src/raw-icons/brand-icons && npx prettier --write src/brand-icons/index.tsx",
+    "generate-icons:duotone": "rm -rf ./src/duotone-icons && svgr --svgo-config ./configs/duotone-icons-svgoconfig.json --template ./templates/duotone-icons-template.js -d ./src/duotone-icons ./src/raw-icons/duotone-icons && node ./scripts/duotone-color-replacer.js && npx prettier --write src/duotone-icons/*.tsx",
+    "generate-icons:3D": "rm -rf ./src/3d-icons && svgr --svgo-config ./configs/3d-icons-svgoconfig.json -d ./src/3d-icons ./src/raw-icons/3d-icons && node ./scripts/3d-size-replacer.js && npx prettier --write src/3d-icons/*.tsx",
+    "clean": "rimraf dist",
+    "debug:web-icons": "cd ../../../scripts && node web-icons-local-dev.js"
+  },
+  "dependencies": {
+    "@toddle-edu/ds-theme": "^2.6.7",
+    "classnames": "^2.3.1"
+  },
+  "devDependencies": {
+    "@svgr/cli": "^5.5.0",
+    "@svgr/core": "^5.5.0",
+    "@types/node": "^15.3.0",
+    "autoprefixer": "^10.2.5",
+    "copyfiles": "^2.4.1",
+    "path": "^0.12.7",
+    "replace-in-file": "^6.3.2",
+    "rimraf": "^3.0.2",
+    "tsc-watch": "^4.6.0",
+    "typescript": "^4.1.2"
+  },
+  "peerDependencies": {
+    "react": "^16.0.0 || ^17.0.0 || ^18.0.0"
+  },
+  "gitHead": "60ed9cffb5c2fef127d27c96fd2d4e26fd89e965"
+}

@@ -1,0 +1,25 @@
+/// <reference types="react" />
+import moment, { LocaleSpecifier } from "moment";
+import { DateRangeInfo } from "./DatePicker";
+export declare const PLACEHOLDER_DATE = "2001-01-01";
+export declare const PrevIcon: () => JSX.Element;
+export declare const NextIcon: () => JSX.Element;
+export declare const DATE_LONG_DATE_FORMAT: Map<string, string>;
+export declare const DATE_PICKER_FORMAT = "D MMM YYYY";
+export declare const DATE_TIME_PICKER_FORMAT = "D MMM YYYY, h:mm A";
+export declare const MONTH_PICKER_FORMAT = "MMMM YYYY";
+export declare const YEAR_PICKER_FORMAT = "YYYY";
+export declare function getFormat(picker: string, format?: string, isTimePickerVisible?: boolean): string | string[];
+export declare const compareTime: (time1: moment.Moment, time2: moment.Moment, compareFunc: (a: number, b: number) => boolean) => boolean;
+export declare const getStart: (value: moment.Moment | null, minDate?: moment.Moment | null | undefined) => moment.Moment;
+export declare const getEnd: (value: moment.Moment | null, maxDate?: moment.Moment | null | undefined) => moment.Moment;
+export declare const getRelativeSuffix: (date: moment.Moment, showDay: boolean) => string;
+export declare const getFormattedMomentTime: (timeObject: moment.Moment | undefined) => moment.Moment | undefined;
+export declare const getDefaultTime: (value?: moment.Moment | null | undefined, initialTime?: moment.Moment | undefined, minTime?: moment.Moment | undefined, maxTime?: moment.Moment | undefined) => moment.Moment | undefined;
+export declare const renderPlaceHolder: (customDefaultString?: string | undefined, picker?: string, showTimePicker?: boolean, customFormat?: string | undefined, language?: LocaleSpecifier) => string;
+export declare const getRangePlaceholderText: (customDefaultString?: string | undefined, customFormat?: string | undefined, showTimePicker?: boolean, language?: LocaleSpecifier) => [string, string];
+export declare const onOpen: () => void;
+export declare const addHoverStyles: () => void;
+export declare const removeHoverStyles: () => void;
+export declare const handleHover: () => void;
+export declare const renderSelectedDaysFooter: (range: DateRangeInfo) => JSX.Element;

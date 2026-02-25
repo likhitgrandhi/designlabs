@@ -1,0 +1,31 @@
+{
+  "name": "@toddle-edu/eslint-plugin-common",
+  "version": "2.0.4",
+  "description": "A specialized ESLint package ensuring eslint rules consistency within Toddle's codebase.",
+  "main": "lib/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "trypublish": "npm publish || true"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/toddle-edu/eslint-rules-common.git"
+  },
+  "keywords": [
+    "eslint",
+    "custom-plugin",
+    "es6",
+    "recommended"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/toddle-edu/eslint-rules-common/issues"
+  },
+  "homepage": "https://github.com/toddle-edu/eslint-rules-common#readme",
+  "dependencies": {
+    "eslint": "^8.57.0",
+    "eslint-plugin-import": "^2.29.1",
+    "lodash": "^4.17.21"
+  }
+}

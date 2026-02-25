@@ -1,0 +1,22 @@
+export declare const densityTokens: {
+    "scaled-400": string;
+    "scaled-200": string;
+    "scaled-160": string;
+    "scaled-120": string;
+    "scaled-100": string;
+    "scaled-80": string;
+    "scaled-60": string;
+    "scaled-40": string;
+    "scaled-20": string;
+    "scaled-0": string;
+    "static-400": string;
+    "static-200": string;
+    "static-160": string;
+    "static-120": string;
+    "static-100": string;
+    "static-80": string;
+    "static-60": string;
+    "static-40": string;
+    "static-20": string;
+    "static-0": string;
+};

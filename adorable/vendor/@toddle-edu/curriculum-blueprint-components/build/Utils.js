@@ -1,0 +1,1 @@
+import s from"lodash";const t=({id:t="",isCardView:o=!0})=>{const l=s.sum(s.map(s.split(t,""),Number))%8+1;return o?`https://cloud.toddleapp.com/assets/illustrations/CardPlaceholder${l}.svg`:`https://cloud.toddleapp.com/assets/illustrations/CoverPlaceholder${l}.svg`};export{t as getPlaceholderImageUrl};

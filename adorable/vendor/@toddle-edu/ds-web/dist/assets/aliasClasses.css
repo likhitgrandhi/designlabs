@@ -1,0 +1,147 @@
+@layer utilities {
+  /* ===== BORDER CLASSES ===== */
+  .border-active {
+    border-color: var(--border-active);
+  }
+
+  .border-brand {
+    border-color: var(--border-brand);
+  }
+
+  .border-disabled {
+    border-color: var(--border-disabled);
+  }
+
+  .border-focus {
+    border-color: var(--border-focus);
+  }
+
+  .border-hover {
+    border-color: var(--border-hover);
+  }
+
+  .border-overlay {
+    border-color: var(--border-overlay);
+  }
+
+  .border-primary {
+    border-color: var(--border-primary);
+  }
+
+  .border-secondary {
+    border-color: var(--border-secondary);
+  }
+
+  .border-selected {
+    border-color: var(--border-selected);
+  }
+
+  .border-bold-hover {
+    border-color: var(--border-bold-hover);
+  }
+
+  .border-bold-primary {
+    border-color: var(--border-bold-primary);
+  }
+
+  .border-bold-secondary {
+    border-color: var(--border-bold-secondary);
+  }
+
+  .border-semantic-error {
+    border-color: var(--border-semantic-error);
+  }
+
+  .border-semantic-info {
+    border-color: var(--border-semantic-info);
+  }
+
+  .border-semantic-success {
+    border-color: var(--border-semantic-success);
+  }
+
+  .border-semantic-warning {
+    border-color: var(--border-semantic-warning);
+  }
+
+  /* ===== ICON CLASSES ===== */
+  .icon-active {
+    color: var(--icon-active);
+  }
+
+  .icon-disabled {
+    color: var(--icon-disabled);
+  }
+
+  .icon-hover {
+    color: var(--icon-hover);
+  }
+
+  .icon-primary {
+    color: var(--icon-primary);
+  }
+
+  .icon-reverse {
+    color: var(--icon-reverse);
+  }
+
+  .icon-secondary {
+    color: var(--icon-secondary);
+  }
+
+  .icon-selected {
+    color: var(--icon-selected);
+  }
+
+  .icon-semantic-error {
+    color: var(--icon-semantic-error);
+  }
+
+  .icon-semantic-info {
+    color: var(--icon-semantic-info);
+  }
+
+  .icon-semantic-success {
+    color: var(--icon-semantic-success);
+  }
+
+  .icon-semantic-warning {
+    color: var(--icon-semantic-warning);
+  }
+
+  .text-disabled {
+    color: var(--text-disabled);
+  }
+
+  .text-placeholder {
+    color: var(--text-placeholder);
+  }
+
+  .text-primary {
+    color: var(--text-primary);
+  }
+
+  .text-reverse {
+    color: var(--text-reverse);
+  }
+
+  .text-secondary {
+    color: var(--text-secondary);
+  }
+
+  .text-semantic-error {
+    color: var(--text-semantic-error);
+  }
+
+  .text-semantic-info {
+    color: var(--text-semantic-info);
+  }
+
+  .text-semantic-success {
+    color: var(--text-semantic-success);
+  }
+
+  .text-semantic-warning {
+    color: var(--text-semantic-warning);
+  }
+}

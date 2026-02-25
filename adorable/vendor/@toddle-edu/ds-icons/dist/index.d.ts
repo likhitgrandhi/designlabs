@@ -1,0 +1,13 @@
+export * from "./brand-icons";
+export * from "./colored-icons";
+export * from "./duotone-icons";
+export * from "./filled-icons";
+export * from "./outlined-icons";
+export * from "./3d-icons";
+export * as BrandIcons from "./brand-icons";
+export * as ColoredIcons from "./colored-icons";
+export * as DuoToneIcons from "./duotone-icons";
+export * as Icons3d from "./3d-icons";
+export * as FilledIcons from "./filled-icons";
+export * as OutlinedIcons from "./outlined-icons";
+export { SystemIconProps, BrandIconProps, ColoredIconProps, SystemIconSizes, DuoToneIconProps, } from "./utils/typeDefinitions";

@@ -1,0 +1,1 @@
+import e from"lodash";const t=({t:l,textObj:a,backendTemplate:o,shouldAlwaysReturnLocalizedValue:u=!1})=>{if(e.isNil(a)||e.isEmpty(a)||"function"!=typeof l)return"";const{defaultValue:i,localizedKey:n,key:r}=a;if(r)return t({t:l,textObj:e.get(o,r,{}),shouldAlwaysReturnLocalizedValue:u});const s=l(n);return u?{value:i||s,localizedValue:s}:i||s};export{t as default};

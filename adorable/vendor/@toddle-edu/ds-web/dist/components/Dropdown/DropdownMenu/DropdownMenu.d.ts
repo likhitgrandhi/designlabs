@@ -1,0 +1,60 @@
+import React from "react";
+import { MenuProps } from "antd";
+import { ShortcutPropType, PrefixSizeType } from "../../../Utils/commonTypes";
+export interface OptionInterfaceV2 {
+    isSubMenu?: boolean;
+    isDivider?: boolean;
+    isItemGroup?: boolean;
+    isDestructive?: boolean;
+    customTestId?: string;
+    disabled?: boolean;
+    disabledTooltip?: React.ReactElement | string;
+    icon?: React.ReactElement;
+    key: string;
+    label?: string;
+    options?: OptionInterfaceV2[];
+    subText?: string;
+    customOverlay?: React.ReactElement;
+    isArchived?: boolean;
+    tooltipPlacement?: string;
+    suffix?: React.ReactElement | string;
+    placeholder?: string;
+    shortcut?: ShortcutPropType;
+    iconSize?: PrefixSizeType;
+    labelSuffix?: React.ReactElement;
+}
+declare type OnShortcutPressInput = {
+    keyPath: string[];
+    key: string;
+};
+export interface DropdownMenuV2Props extends MenuProps {
+    dropdownName?: string;
+    focusOverlay?: boolean;
+    hasMultilineOptions?: boolean;
+    infiniteScrollLoader?: React.ReactElement;
+    isMatchingTextEnabled?: boolean;
+    isSearchEnabled?: boolean;
+    isVisible?: boolean;
+    itemTitleContainerStyle?: React.CSSProperties;
+    loader?: React.ReactElement;
+    noResultDescription?: string;
+    noResultLabel?: string;
+    options?: OptionInterfaceV2[];
+    overlayHeight?: string;
+    searchText?: string;
+    selectionType?: "radio" | "tick";
+    shouldStopPropagation?: boolean;
+    showNoResultBanner?: boolean;
+    showSelection?: boolean;
+    size?: "small" | "medium" | "large";
+    staticOption?: OptionInterfaceV2;
+    testId?: string;
+    triggerSubmenuOnClick?: boolean;
+    value?: string;
+    getTooltipContainer?: (triggerNode: HTMLElement) => HTMLElement;
+    onScrollEnd?: () => void;
+    onShortcutPress?: (input: OnShortcutPressInput) => void;
+    onSearchTextChange?: (value: string) => void;
+}
+export declare function DropdownMenu(props: DropdownMenuV2Props): JSX.Element;
+export {};

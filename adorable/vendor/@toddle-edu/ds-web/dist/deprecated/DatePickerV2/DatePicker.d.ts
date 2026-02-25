@@ -1,0 +1,50 @@
+import React from "react";
+import moment from "moment";
+export declare type DatePickerType = "date" | "month" | "year" | "week";
+export declare type DatePickerVariantType = "inline" | "outlined";
+export declare type DatePickerSizeType = "medium" | "large";
+export interface DatePickerPropsV2 {
+    picker?: DatePickerType;
+    format?: string;
+    value?: moment.Moment | null;
+    label?: string;
+    placeholder?: string;
+    variant?: DatePickerVariantType;
+    size?: DatePickerSizeType;
+    isClearable?: boolean;
+    disabled?: boolean;
+    disabledDays?: Array<number>;
+    minDate?: moment.Moment | null;
+    maxDate?: moment.Moment | null;
+    timeValue?: moment.Moment;
+    onTimeChange?: (timeValue?: moment.Moment) => void;
+    startDate?: moment.Moment | null;
+    hasError?: boolean;
+    onChange?: (value1: moment.Moment | null, value2?: moment.Moment | null, action?: {
+        changeType: DatePickerType | "time";
+    }) => void;
+    children?: React.ReactElement;
+    inputReadOnly?: boolean;
+    showDay?: boolean;
+    showTimePicker?: boolean;
+    lang?: string;
+    testId?: string;
+    initialTime?: moment.Moment;
+    timePickerLabel?: string;
+    minTime?: moment.Moment;
+    maxTime?: moment.Moment;
+    customDefaultString?: string;
+    allowYearSelection?: boolean;
+    showIcon?: boolean;
+    getPopupContainer?: (triggerNode: HTMLElement) => HTMLElement;
+    "aria-label"?: string;
+    "aria-labelledby"?: string;
+    "aria-describedby"?: string;
+    "aria-required"?: boolean;
+}
+export declare const iconSizeMap: {
+    small: string;
+    medium: string;
+    large: string;
+};
+export declare const DatePickerV2: React.ForwardRefExoticComponent<DatePickerPropsV2 & React.RefAttributes<unknown>>;

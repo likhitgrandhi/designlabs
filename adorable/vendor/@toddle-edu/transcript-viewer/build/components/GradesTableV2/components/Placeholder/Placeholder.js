@@ -1,0 +1,1 @@
+import{d as e}from"../../../../_virtual/index.js";import r from"./Placeholder.scss.js";import{jsx as a}from"react/jsx-runtime";const o=()=>{const o=e.c(1);let s;return o[0]===Symbol.for("react.memo_cache_sentinel")?(s=a("div",{className:r.placeholderWrapper,children:a("div",{className:r.placeholder})}),o[0]=s):s=o[0],s};export{o as default};

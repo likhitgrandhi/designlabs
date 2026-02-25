@@ -1,0 +1,40 @@
+@mixin regular-font() {
+  //  font-family: "AvenirNextLTW01-Regular";
+  font-family: AvenirNext, Avenir Next, Arial, serif, sans-serif, system-ui; /* Ideally this should also not be required, cos we've only 1 font family */
+  font-weight: 400;
+}
+@mixin italic-font() {
+  // font-family: "AvenirNextLTW01-Italic";
+  font-family: AvenirNext, Avenir Next, Arial, serif, sans-serif, system-ui;
+  font-weight: 400;
+  font-style: italic;
+}
+@mixin medium-font() {
+  font-family: AvenirNext, Avenir Next, Arial, serif, sans-serif, system-ui;
+  font-weight: 500;
+  // font-family: "AvenirNextLTW01-Medium";
+}
+@mixin medium-italic-font() {
+  // font-family: "AvenirNextLTW01-MediumI_721278";
+  font-family: AvenirNext, Avenir Next, Arial, serif, sans-serif, system-ui;
+  font-weight: 500;
+  font-style: italic;
+}
+
+@mixin demi-bold-font() {
+  // font-family: "Avenir Next LT W01 Demi";
+  font-family: AvenirNext, Avenir Next, Arial, serif, sans-serif, system-ui;
+  font-weight: 600;
+}
+
+@mixin demi-bold-italic-font() {
+  font-family: AvenirNext, Avenir Next, Arial, serif, sans-serif, system-ui;
+  font-weight: 600;
+  font-style: italic;
+}
+
+@mixin bold-font() {
+  // font-family: "Avenir Next LT W01 Bold";
+  font-family: AvenirNext, Avenir Next, Arial, serif, sans-serif, system-ui;
+  font-weight: 700;
+}

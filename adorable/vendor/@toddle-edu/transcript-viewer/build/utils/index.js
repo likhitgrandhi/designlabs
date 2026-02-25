@@ -1,0 +1,1 @@
+export{default as getTextValue}from"./getTextValue.js";export{default as getPaperHeightAndWidth}from"./getPaperHeightAndWidth.js";export{default as exposeDOMFunctionsToPage}from"./exposeDOMFunctionsToPage.js";export{default as getIsWatermarkVisible}from"./getIsWatermarkVisible.js";

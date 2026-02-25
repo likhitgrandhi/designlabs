@@ -1,0 +1,33 @@
+/* naming convention : red100 */
+@layer base {
+  :root {
+    --fz-00: 0px;
+    --fz-10: 10px;
+    --fz-11: 11px;
+    --fz-12: 12px;
+    --fz-14: 14px;
+    --fz-16: 16px;
+    --fz-18: 18px;
+    --fz-20: 20px;
+    --fz-24: 24px;
+    --fz-28: 28px;
+    --fz-32: 32px;
+    --fz-40: 40px;
+
+    --font-size-25: var(--fz-10);
+    --font-size-50: var(--fz-11);
+    --font-size-75: var(--fz-12);
+    --font-size-100: var(--fz-14);
+    --font-size-200: var(--fz-16);
+    --font-size-300: var(--fz-18);
+    --font-size-400: var(--fz-20);
+    --font-size-500: var(--fz-24);
+    --font-size-600: var(--fz-28);
+    --font-size-700: var(--fz-32);
+    --font-size-800: var(--fz-40);
+  }
+
+  /* add tokens for mobile */
+  /* .mobile {
+  } */
+}

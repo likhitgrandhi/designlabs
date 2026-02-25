@@ -1,0 +1,1 @@
+var e={container:"CourseViewLoader_container__DLPFL",cardsContainer:"CourseViewLoader_cardsContainer__W9nok",card:"CourseViewLoader_card__8q23Z",cardLeft:"CourseViewLoader_cardLeft__LokH4",cardRight:"CourseViewLoader_cardRight__72JVD",coverImage:"CourseViewLoader_coverImage__-lacP"};export{e as default};

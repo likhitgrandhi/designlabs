@@ -1,0 +1,14 @@
+import { SystemIconSizes } from "@toddle-edu/ds-icons";
+import { Extends, SizeType } from "../../../Utils/commonTypes";
+export declare type ButtonSize = "large" | "medium" | "small" | "x-small";
+declare type ButtonSizeMapType = Record<ButtonSize, string>;
+export declare const ButtonSizeMap: ButtonSizeMapType;
+export declare const InlineButtonRadius: ButtonSizeMapType;
+export declare const ButtonIconSizeMap: Record<ButtonSize, Exclude<SystemIconSizes, "small">>;
+export declare const iconButtonSizeMap: ButtonSizeMapType;
+export declare const compactIconButtonSizeMap: ButtonSizeMapType;
+export declare const iconButtonV2BorderRadiusMap: ButtonSizeMapType;
+export declare const outlinedIconButtonV2PaddingMap: ButtonSizeMapType;
+export declare const nonOutlinedIconButtonV2PaddingMap: ButtonSizeMapType;
+export declare const buttonBadgeSizeMap: Record<ButtonSize, Extends<SizeType, "x-small" | "xx-small" | "xxx-small">>;
+export {};

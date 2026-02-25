@@ -1,0 +1,37 @@
+import { ReactElement } from "react";
+import { Key } from "react-stately";
+import { ChildrenType } from "../Filters/types";
+import { MenuOptionProps } from "../Menu/commonHelpers/commonTypes";
+export interface ChecklistDropdownProps {
+    children: ChildrenType;
+    options: Array<MenuOptionProps>;
+    selectedKeys: Array<Key>;
+    onChange?: (newValue: Array<Key>) => void;
+    onOpenChange?: (visible: boolean) => void;
+    isSearchEnabled?: boolean;
+    primaryButtonLabel?: string;
+    secondaryButtonLabel?: string;
+    isConfirmation?: boolean;
+    onSearchTextChange?: (value: string) => void;
+    checklistLabel?: string;
+    allOptionLabel?: string;
+    isSelectAllEnabled?: boolean;
+    infiniteScrollLoader?: ReactElement | null;
+    noResultLabel?: string;
+    checklistContainerClassName?: string;
+    isMatchingTextEnabled?: boolean;
+    allOptionPrefix?: ReactElement;
+    showSelectedOptionsOnTop?: boolean;
+    testId?: string;
+    onScrollEnd?: () => void;
+    sortSelectedOptions?: boolean;
+    lang?: string;
+    placeholder?: string;
+    noResultDescription?: string;
+    hasMultilineOptions?: boolean;
+    placement?: string;
+    disabled?: boolean;
+    getPopupContainer?: () => HTMLElement;
+    scrollContainerRef?: React.RefObject<HTMLElement>;
+    overlayClassName?: string;
+}

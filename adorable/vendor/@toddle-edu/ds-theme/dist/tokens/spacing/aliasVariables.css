@@ -1,0 +1,49 @@
+@layer base {
+  :root {
+    --space-scaled-400: var(--size-40);
+    --space-scaled-200: var(--size-20);
+    --space-scaled-160: var(--size-16);
+    --space-scaled-120: var(--size-12);
+    --space-scaled-100: var(--size-10);
+    --space-scaled-80: var(--size-8);
+    --space-scaled-60: var(--size-6);
+    --space-scaled-40: var(--size-4);
+    --space-scaled-20: var(--size-2);
+    --space-scaled-0: var(--size-0);
+
+    --space-static-400: var(--size-40);
+    --space-static-200: var(--size-20);
+    --space-static-160: var(--size-16);
+    --space-static-120: var(--size-12);
+    --space-static-100: var(--size-10);
+    --space-static-80: var(--size-8);
+    --space-static-60: var(--size-6);
+    --space-static-40: var(--size-4);
+    --space-static-20: var(--size-2);
+    --space-static-0: var(--size-0);
+  }
+
+  .compact {
+    --space-scaled-400: var(--size-32);
+    --space-scaled-200: var(--size-12);
+    --space-scaled-160: var(--size-10);
+    --space-scaled-120: var(--size-8);
+    --space-scaled-100: var(--size-6);
+    --space-scaled-80: var(--size-2);
+    --space-scaled-60: var(--size-2);
+    --space-scaled-40: var(--size-0);
+    --space-scaled-20: var(--size-0);
+    --space-scaled-0: var(--size-0);
+
+    --space-static-400: var(--size-40);
+    --space-static-200: var(--size-20);
+    --space-static-160: var(--size-16);
+    --space-static-120: var(--size-12);
+    --space-static-100: var(--size-10);
+    --space-static-80: var(--size-8);
+    --space-static-60: var(--size-6);
+    --space-static-40: var(--size-4);
+    --space-static-20: var(--size-2);
+    --space-static-0: var(--size-0);
+  }
+}

@@ -1,0 +1,106 @@
+export const commonButtonStyles = "focus:outline-none focus-visible:ring-2 focus-visible:ring-interactiveTwoDefault";
+export const iconButtonVariantStyleMap = {
+    light: {
+        primary: "bg-interactiveOneDefault hover:bg-interactiveOneHover",
+        progressive: "bg-interactiveTwoDefault hover:bg-interactiveTwoHover",
+        "toddle-buddy": "bg-purple300 hover:bg-purple200",
+        destructive: "bg-interactiveOneDefault hover:bg-interactiveOneHover",
+        "outlined-subtle": "border border-borderSubtle hover:border-borderHover",
+        plain: "hover:bg-surfaceHover",
+        on: "bg-white hover:bg-surfaceHover",
+        dark: "bg-surfaceDark hover:bg-surfaceDarkHover",
+        outlined: "border border-borderDarkSubtle hover:border-borderDarkHover",
+        dismissive: "bg-surfaceWhite border border-borderDark hover:border-borderDark hover:bg-surfaceHover",
+        "plain-default": "bg-surfaceDefault hover:bg-surfaceDefaultHover",
+        "plain-subtle": "bg-surfaceSubtle hover:bg-surfaceSubtleHover",
+        neutral: "bg-interactiveFourDefault hover:bg-interactiveFourHover",
+    },
+    dark: {
+        primary: "bg-interactiveOneDefault hover:bg-interactiveOneHover",
+        progressive: "bg-interactiveTwoDefault hover:bg-interactiveTwoHover",
+        "toddle-buddy": "bg-purple300 hover:bg-purple200",
+        destructive: "bg-interactiveOneDefault hover:bg-interactiveOneHover",
+        "outlined-subtle": "border border-borderOnSubtle hover:border-borderOnHover hover:bg-surfaceDarkHover",
+        plain: "hover:bg-surfaceDarkHover",
+        on: "bg-white hover:bg-surfaceHover",
+        dark: "bg-surfaceDark hover:bg-surfaceDarkHover",
+        outlined: "border border-borderDarkSubtle hover:border-borderOnHover hover:bg-surfaceDarkHover",
+        dismissive: "bg-surfaceWhite border border-borderDark hover:border-borderDark hover:bg-surfaceHover",
+        "plain-default": "bg-surfaceDarkDisabled hover:bg-surfaceDarkHover",
+        "plain-subtle": "bg-surfaceDarkDisabled hover:bg-surfaceDarkHover",
+        neutral: "bg-surfaceDefaultHover hover:bg-surfaceWhite",
+    },
+};
+export const iconButtonVariantStyleMapV2 = {
+    light: Object.assign(Object.assign({}, iconButtonVariantStyleMap.light), { "outlined-subtle": "border border-borderSubtle hover:border-borderHover hover:bg-surfaceHover", outlined: "border border-borderDarkSubtle hover:border-borderDarkHover hover:bg-surfaceHover" }),
+    dark: iconButtonVariantStyleMap.dark
+};
+export const iconButtonVariantActivatedStyleMap = {
+    light: {
+        primary: "bg-interactiveOneHover",
+        progressive: "bg-interactiveTwoHover",
+        "toddle-buddy": "bg-purple200",
+        destructive: "bg-interactiveOneHover",
+        "outlined-subtle": "border border-interactiveFourDefault",
+        plain: "bg-surfaceActive",
+        on: "",
+        dark: "bg-surfaceDarkActive",
+        outlined: "border border-interactiveFourDefault bg-surfaceActive",
+        dismissive: "border border-borderDark bg-surfaceActive",
+        "plain-default": "bg-surfaceDefault",
+        "plain-subtle": "bg-surfaceSubtle",
+        neutral: "bg-interactiveFourDefault",
+    },
+    dark: {
+        primary: "bg-interactiveOneHover",
+        progressive: "bg-interactiveTwoHover",
+        "toddle-buddy": "bg-purple200",
+        destructive: "bg-interactiveOneHover",
+        "outlined-subtle": "border border-borderOnActive ",
+        plain: "bg-surfaceDarkActive ",
+        on: "",
+        dark: "bg-surfaceDarkActive",
+        outlined: "border border-borderOnActive bg-surfaceDarkActive",
+        dismissive: "border border-borderDark bg-surfaceActive",
+        "plain-default": "bg-surfaceDarkActive",
+        "plain-subtle": "bg-surfaceDarkActive",
+        neutral: "bg-surfaceWhite",
+    },
+};
+export const iconButtonVariantActivatedStyleMapV2 = {
+    light: Object.assign(Object.assign({}, iconButtonVariantActivatedStyleMap.light), { "outlined-subtle": "border border-borderActive", outlined: "border border-borderActive" }),
+    dark: iconButtonVariantActivatedStyleMap.dark
+};
+export const iconButtonDisabledStyleMap = {
+    light: {
+        primary: "bg-surfaceDisabled",
+        progressive: "bg-surfaceDisabled",
+        "toddle-buddy": "bg-surfaceDisabled",
+        destructive: "bg-surfaceDisabled",
+        "outlined-subtle": "border border-borderSubtle bg-surfaceDisabled",
+        plain: "",
+        on: "",
+        dark: "bg-surfaceDark",
+        outlined: "border border-borderSubtle bg-surfaceWhite",
+        dismissive: "border border-borderDefault",
+        "plain-default": "bg-surfaceDefault",
+        "plain-subtle": "bg-surfaceDisabled",
+        neutral: "bg-surfaceDisabled",
+    },
+    dark: {
+        primary: "bg-surfaceDarkDisabled",
+        progressive: "bg-surfaceDarkDisabled",
+        "toddle-buddy": "bg-surfaceDarkDisabled",
+        destructive: "bg-surfaceDarkDisabled",
+        "outlined-subtle": "border border-borderOnSubtle",
+        plain: "",
+        on: "",
+        dark: "bg-surfaceDark",
+        outlined: "border border-borderOnSubtle bg-surfaceDark",
+        dismissive: "border border-borderDefault",
+        "plain-default": "bg-surfaceDarkDisabled",
+        "plain-subtle": "bg-surfaceDarkDisabled",
+        neutral: "bg-surfaceDarkDisabled",
+    },
+};
+//# sourceMappingURL=commonStyles.js.map

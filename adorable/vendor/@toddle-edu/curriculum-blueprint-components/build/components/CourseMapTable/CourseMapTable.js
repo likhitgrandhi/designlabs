@@ -1,0 +1,1 @@
+import e from"./CourseMapTable.scss.js";import{Table as r}from"@toddle-edu/ds-web";import{jsx as o}from"react/jsx-runtime";function a({headers:a,feedData:s,onRowClick:t}){return o("div",{className:e.container,children:o(r,{headers:a,data:s,onRowClick:t,dsVersion:"2.0"})})}export{a as default};

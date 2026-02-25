@@ -1,0 +1,3 @@
+import React from "react";
+import { DragAndDropListItemProps } from "../Util/commonTypes";
+export declare const DragAndDropListItem: React.MemoExoticComponent<({ item, provided, index, snapshot, onChange, itemList, listType, itemPlaceholder, currentActiveItem, onEnterPress, setCurrentActiveItem, testId, showDeleteItemButton, alwaysShowDragIcon, mode, dragIconStyles, setDraggedItemRef, size, paddingY, isDragActive, currentDragDestination, currentDraggingElement, showAddAnotherItemButton, onBlur, canDeleteAllItems, disableDragForEmptyItem, placement, }: DragAndDropListItemProps) => JSX.Element>;

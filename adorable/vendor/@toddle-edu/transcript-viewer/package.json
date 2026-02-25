@@ -1,0 +1,94 @@
+{
+  "name": "@toddle-edu/transcript-viewer",
+  "version": "1.0.16",
+  "description": "Transcript Viewer component for Toddle's codebase",
+  "author": "",
+  "homepage": "https://github.com/toddle-edu/toddle-common-library#readme",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/toddle-edu/toddle-common-library.git"
+  },
+  "bugs": {
+    "url": "https://github.com/toddle-edu/toddle-common-library/issues"
+  },
+  "type": "module",
+  "module": "build/index.js",
+  "main": "build/index.js",
+  "exports": {
+    ".": {
+      "import": "./build/index.js",
+      "require": "./build/index.js"
+    },
+    "./styles.css": "./build/styles.css",
+    "./Utils": {
+      "import": "./build/utils/index.js",
+      "require": "./build/utils/index.js"
+    },
+    "./Constants": {
+      "import": "./build/modules/constants.js",
+      "require": "./build/modules/constants.js"
+    }
+  },
+  "files": [
+    "build"
+  ],
+  "scripts": {
+    "build": "npm run check && rm -rf build && rollup -c",
+    "watch": "rm -rf build && rollup -c -w",
+    "watch:web": "CURRENT_PROJECT=web npm run watch",
+    "watch:pdf": "CURRENT_PROJECT=pdf npm run watch",
+    "watch:all": "CURRENT_PROJECT=all npm run watch",
+    "update-packages": "npm install -g npm-check-updates && ncu -u && npm install",
+    "lint": "eslint src/",
+    "lint:fix": "eslint src/ --fix",
+    "lint:all": "eslint src/ build/",
+    "lint:all:fix": "eslint src/ build/ --fix",
+    "format": "prettier --write src/",
+    "format:check": "prettier --check src/",
+    "format:all": "prettier --write .",
+    "check": "npm run lint && npm run format:check",
+    "trypublish": "npm publish || true",
+    "prepare": "npm run build"
+  },
+  "keywords": [],
+  "peerDependencies": {
+    "lodash": "*",
+    "react": ">=17.0.2",
+    "@toddle-edu/common-utils": ">=2.3.62"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.4",
+    "@babel/eslint-parser": "^7.28.4",
+    "@babel/preset-env": "^7.28.3",
+    "@babel/preset-react": "^7.27.1",
+    "@eslint/js": "^9.37.0",
+    "@rollup/plugin-babel": "^6.1.0",
+    "@rollup/plugin-commonjs": "^28.0.6",
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "@rollup/plugin-replace": "^6.0.2",
+    "@rollup/plugin-terser": "^0.4.4",
+    "babel-plugin-react-compiler": "^1.0.0",
+    "dotenv": "^17.2.3",
+    "eslint": "^9.37.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-prettier": "^5.5.4",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.0.0",
+    "eslint-plugin-sonarjs": "^3.0.5",
+    "eslint-plugin-unused-imports": "^4.2.0",
+    "glob": "^11.0.3",
+    "lodash": "^4.17.21",
+    "ncp": "^2.0.0",
+    "postcss": "^8.5.6",
+    "prettier": "^3.6.2",
+    "rollup": "^4.52.4",
+    "rollup-plugin-peer-deps-external": "^2.2.4",
+    "rollup-plugin-postcss": "^4.0.2",
+    "sass": "^1.93.2"
+  },
+  "dependencies": {
+    "react-compiler-runtime": "^1.0.0"
+  }
+}

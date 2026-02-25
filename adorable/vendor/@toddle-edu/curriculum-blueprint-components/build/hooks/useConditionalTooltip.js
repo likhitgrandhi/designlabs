@@ -1,0 +1,1 @@
+import{useState as t,useEffect as r}from"react";const e=({textContainerRef:e})=>{const[n,c]=t(!1);return r(()=>{(()=>{if(e.current){const{scrollWidth:t,clientWidth:r}=e.current;c(t>r)}})()},[e]),n};export{e as default};

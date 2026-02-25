@@ -1,0 +1,1 @@
+var t={previewContainer:"StudentPhoto_previewContainer__B1wRh StudentPhoto_container__y7vPP",image:"StudentPhoto_image__PskXr StudentPhoto_container__y7vPP",svg:"StudentPhoto_svg__2r55f"};export{t as default};

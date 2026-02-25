@@ -1,0 +1,63 @@
+{
+  "name": "@toddle-edu/ds-data-grid",
+  "description": "Toddle Data Grid",
+  "version": "0.121.2",
+  "main": "dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "start": "webpack --mode development --watch",
+    "start:local": "PORT=3001 react-scripts start",
+    "build:package": "webpack --mode production",
+    "start:storybook": "cd ../../storybook && yarn storybook",
+    "clean": "rimraf dist",
+    "debug:data-grid": "cd ../../../scripts && node data-grid-local-dev.js",
+    "build-and-debug:data-grid": "yarn build:package && yarn debug:data-grid"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.21.3",
+    "@babel/plugin-proposal-class-properties": "^7.18.6",
+    "@babel/preset-env": "^7.20.2",
+    "@babel/preset-react": "^7.18.6",
+    "@toddle-edu/glide-data-grid": "^1.0.7",
+    "babel-loader": "^9.1.2",
+    "classnames": "^2.3.2",
+    "css-loader": "^6.7.3",
+    "lodash": "^4.17.21",
+    "marked": "^13.0.3",
+    "mini-css-extract-plugin": "^2.8.1",
+    "moment": "2.30.1",
+    "postcss-loader": "^7.1.0",
+    "react-laag": "^2.0.5",
+    "react-responsive-carousel": "^3.2.23",
+    "react-scripts": "5.0.1",
+    "sass": "^1.59.3",
+    "sass-loader": "^13.2.0",
+    "style-loader": "^3.3.2",
+    "webpack": "^5.76.2",
+    "webpack-bundle-analyzer": "^4.9.1",
+    "webpack-cli": "^5.0.1",
+    "webpack-dev-server": "^4.12.0"
+  },
+  "peerDependencies": {
+    "@toddle-edu/ds-icons": "^1.8.51",
+    "@toddle-edu/ds-web": "^1.75.0",
+    "lodash": "^4.17.21",
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "gitHead": "50590d0fccc586e14b81eaa19feea87ea4b80c52"
+}

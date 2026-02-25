@@ -1,0 +1,1 @@
+import{PAGE_SIZE_DIMENSIONS as t}from"../modules/constants.js";const e=({pageSize:e,isLandscape:s})=>{const{base_height:a,base_width:i}=t[e];let o,h;return s?(o=i,h=a):(o=a,h=i),{height:o,width:h}};export{e as default};

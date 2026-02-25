@@ -1,0 +1,84 @@
+{
+  "name": "@toddle-edu/curriculum-blueprint-components",
+  "version": "1.1.2",
+  "description": "Curriculum Blueprint Common Components for web-app and blueprint published website",
+  "author": "",
+  "homepage": "https://github.com/toddle-edu/toddle-common-library#readme",
+  "license": "ISC",
+  "type": "module",
+  "module": "build/index.js",
+  "main": "build/index.js",
+  "exports": {
+    ".": "./build/index.js",
+    "./styles.css": "./build/styles.css"
+  },
+  "files": [
+    "build"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/toddle-edu/toddle-common-library.git"
+  },
+  "scripts": {
+    "build": "npm run check && rm -rf build && rollup -c",
+    "watch": "rm -rf build && rollup -c -w",
+    "watch:web": "CURRENT_PROJECT=web npm run watch",
+    "watch:published": "CURRENT_PROJECT=published npm run watch",
+    "watch:all": "CURRENT_PROJECT=all npm run watch",
+    "update-packages": "npm install -g npm-check-updates && ncu -u && npm install",
+    "lint": "eslint src/",
+    "lint:fix": "eslint src/ --fix",
+    "lint:all": "eslint src/ build/",
+    "lint:all:fix": "eslint src/ build/ --fix",
+    "format": "prettier --write src/",
+    "format:check": "prettier --check src/",
+    "format:all": "prettier --write .",
+    "check": "npm run lint && npm run format:check",
+    "trypublish": "npm publish || true",
+    "prepare": "npm run build"
+  },
+  "bugs": {
+    "url": "https://github.com/toddle-edu/toddle-common-library/issues"
+  },
+  "peerDependencies": {
+    "@toddle-edu/ds-icons": "*",
+    "@toddle-edu/ds-web": "*",
+    "react": ">=17.0.2",
+    "react-dom": ">=16.8.0",
+    "lodash": ">=4.0.0"
+  },
+  "dependencies": {
+    "classnames": "^2.2.6"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.4",
+    "@babel/eslint-parser": "^7.28.4",
+    "@babel/preset-env": "^7.28.3",
+    "@babel/preset-react": "^7.27.1",
+    "@eslint/js": "^9.37.0",
+    "@rollup/plugin-babel": "^6.1.0",
+    "@rollup/plugin-commonjs": "^28.0.6",
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "@rollup/plugin-replace": "^6.0.2",
+    "@rollup/plugin-terser": "^0.4.4",
+    "babel-plugin-react-compiler": "^1.0.0",
+    "dotenv": "^17.2.3",
+    "eslint": "^9.37.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-prettier": "^5.5.4",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.0.0",
+    "eslint-plugin-sonarjs": "^3.0.5",
+    "eslint-plugin-unused-imports": "^4.2.0",
+    "glob": "^11.0.3",
+    "lodash": "^4.17.21",
+    "ncp": "^2.0.0",
+    "postcss": "^8.5.6",
+    "prettier": "^3.6.2",
+    "rollup": "^4.52.4",
+    "rollup-plugin-peer-deps-external": "^2.2.4",
+    "rollup-plugin-postcss": "^4.0.2",
+    "sass": "^1.93.2"
+  }
+}

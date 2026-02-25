@@ -1,0 +1,15 @@
+/* Colour tokens */
+@import "./color/global.css";
+@import "./color/aliasVariables.css";
+
+/* Elevation token */
+@import "./elevation/global.css";
+
+/* Typography tokens */
+@import "./typography/fontSize.css";
+@import "./typography/fontWeight.css";
+@import "./typography/lineHeight.css";
+
+/* Spacing tokens */
+@import "./spacing/global.css";
+@import "./spacing/aliasVariables.css";
